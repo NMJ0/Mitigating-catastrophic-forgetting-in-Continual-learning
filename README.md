@@ -1,6 +1,6 @@
 # Mitigating Catastrophic Forgetting in Continual Learning
 
-A PyTorch implementation of **Task-Specific Sparse Weight Preservation (TSWP)**, a novel approach to mitigate catastrophic forgetting in continual learning through Fisher Information-based parameter identification and sparse weight storage.
+A PyTorch implementation of **Task-Specific Sparse Weight Preservation (TSWP)**, a hybrid approach to mitigate catastrophic forgetting in continual learning through Fisher Information-based parameter identification and sparse weight storage.
 
 ## Overview
 
