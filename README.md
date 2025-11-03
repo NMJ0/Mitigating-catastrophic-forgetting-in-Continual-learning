@@ -11,9 +11,9 @@ The method identifies which parameters are critical for each task using Fisher I
 ## Key Features
 
 - **Fisher Information Computation**: Three methods implemented:
-  - Empirical Fisher (0.1254 seconds)
-  - True Fisher (1.0509 seconds)
-  - Sampled Fisher (1.2343 seconds)
+  - Empirical Fisher 
+  - True Fisher 
+  - Sampled Fisher 
 
 - **Continual Learning Approaches**:
   - Elastic Weight Consolidation (EWC)
